@@ -1,0 +1,333 @@
+/*====================================
+  DHANDAI ENTERPRISES
+  Employee Attendance System
+=====================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(rgba(0,35,102,.75),rgba(0,35,102,.75)),
+    url("../images/background.jpg") no-repeat center center/cover;
+    overflow:hidden;
+}
+
+/*=========================
+LOGIN CONTAINER
+==========================*/
+
+.login-container{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+/*=========================
+LOGIN CARD
+==========================*/
+
+.login-card{
+
+    width:420px;
+    max-width:100%;
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.25);
+
+    border-radius:20px;
+
+    padding:35px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.35);
+
+    animation:fadeIn .8s ease;
+
+}
+
+/*=========================
+LOGO
+==========================*/
+
+.company-logo{
+
+    text-align:center;
+    margin-bottom:25px;
+
+}
+
+.company-logo img{
+
+    width:90px;
+    height:90px;
+    border-radius:50%;
+    background:#fff;
+    padding:8px;
+    box-shadow:0 8px 20px rgba(0,0,0,.25);
+
+}
+
+.company-logo h2{
+
+    color:#fff;
+    margin-top:15px;
+    font-size:28px;
+    font-weight:700;
+
+}
+
+.company-logo p{
+
+    color:#f1f1f1;
+    font-size:14px;
+    margin-top:5px;
+
+}
+
+/*=========================
+INPUTS
+==========================*/
+
+.input-box{
+
+    position:relative;
+    margin-bottom:20px;
+
+}
+
+.input-box input{
+
+    width:100%;
+    padding:15px 45px;
+    border:none;
+    outline:none;
+    border-radius:50px;
+    font-size:16px;
+    background:#fff;
+
+}
+
+.input-box i:first-child{
+
+    position:absolute;
+    left:18px;
+    top:50%;
+    transform:translateY(-50%);
+    color:#003366;
+
+}
+
+#togglePassword{
+
+    position:absolute;
+    right:18px;
+    top:50%;
+    transform:translateY(-50%);
+    cursor:pointer;
+    color:#003366;
+
+}
+
+/*=========================
+OPTIONS
+==========================*/
+
+.login-options{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+    color:#fff;
+    font-size:14px;
+
+}
+
+.login-options a{
+
+    color:#FFD54F;
+    text-decoration:none;
+
+}
+
+.login-options a:hover{
+
+    text-decoration:underline;
+
+}
+
+/*=========================
+BUTTON
+==========================*/
+
+.login-btn{
+
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:50px;
+    background:#FFD700;
+    color:#003366;
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+.login-btn:hover{
+
+    background:#ff9800;
+    color:#fff;
+    transform:translateY(-3px);
+
+}
+
+/*=========================
+FOOTER
+==========================*/
+
+.footer{
+
+    text-align:center;
+    color:#fff;
+    margin-top:25px;
+    font-size:14px;
+
+}
+
+/*=========================
+ANIMATION
+==========================*/
+
+@keyframes fadeIn{
+
+from{
+
+opacity:0;
+transform:translateY(30px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+/*=========================
+TABLET
+==========================*/
+
+@media(max-width:768px){
+
+.login-card{
+
+width:100%;
+padding:25px;
+
+}
+
+.company-logo img{
+
+width:75px;
+height:75px;
+
+}
+
+.company-logo h2{
+
+font-size:24px;
+
+}
+
+.input-box input{
+
+padding:14px 45px;
+font-size:15px;
+
+}
+
+.login-btn{
+
+font-size:16px;
+
+}
+
+}
+
+/*=========================
+MOBILE
+==========================*/
+
+@media(max-width:480px){
+
+body{
+
+padding:15px;
+
+}
+
+.login-card{
+
+padding:20px;
+border-radius:15px;
+
+}
+
+.company-logo img{
+
+width:65px;
+height:65px;
+
+}
+
+.company-logo h2{
+
+font-size:20px;
+
+}
+
+.company-logo p{
+
+font-size:12px;
+
+}
+
+.login-options{
+
+flex-direction:column;
+gap:10px;
+text-align:center;
+
+}
+
+.login-btn{
+
+padding:14px;
+font-size:15px;
+
+}
+
+.footer{
+
+font-size:12px;
+
+}
+
+}

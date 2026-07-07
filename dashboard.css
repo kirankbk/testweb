@@ -1,0 +1,543 @@
+/*=========================================
+ DHANDAI ENTERPRISES
+ Dashboard Sidebar CSS
+==========================================*/
+
+/*==================================
+TOP NAVBAR
+==================================*/
+
+.top-navbar{
+
+    width:100%;
+
+    background:#ffffff;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 25px;
+
+    border-radius:12px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+
+    margin-bottom:25px;
+
+}
+
+.navbar-left{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.navbar-left h2{
+
+    color:#003366;
+
+    font-size:28px;
+
+    font-weight:600;
+
+}
+
+.navbar-left h2 i{
+
+    color:#007BFF;
+
+}
+
+.mobile-menu-btn{
+
+    display:none;
+
+    width:45px;
+
+    height:45px;
+
+    border:none;
+
+    background:#003366;
+
+    color:#fff;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:20px;
+
+}
+
+.navbar-right{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+}
+
+.live-clock{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    background:#f5f7fb;
+
+    padding:10px 15px;
+
+    border-radius:30px;
+
+    font-weight:600;
+
+    color:#003366;
+
+}
+
+.live-clock i{
+
+    color:#007BFF;
+
+}
+
+.admin-profile{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+}
+
+.admin-profile img{
+
+    width:50px;
+
+    height:50px;
+
+    border-radius:50%;
+
+    border:3px solid #007BFF;
+
+}
+
+.admin-profile h4{
+
+    color:#003366;
+
+    font-size:16px;
+
+}
+
+.admin-profile small{
+
+    color:#777;
+
+}
+
+/*=========================
+TABLET
+=========================*/
+
+@media(max-width:992px){
+
+.top-navbar{
+
+flex-wrap:wrap;
+
+gap:15px;
+
+}
+
+.navbar-right{
+
+width:100%;
+
+justify-content:space-between;
+
+}
+
+}
+
+/*=========================
+MOBILE
+=========================*/
+
+@media(max-width:768px){
+
+.mobile-menu-btn{
+
+display:block;
+
+}
+
+.top-navbar{
+
+padding:15px;
+
+}
+
+.navbar-left h2{
+
+font-size:22px;
+
+}
+
+.navbar-right{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+gap:12px;
+
+}
+
+.live-clock{
+
+width:100%;
+
+justify-content:center;
+
+}
+
+.admin-profile{
+
+width:100%;
+
+justify-content:center;
+
+}
+
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f7fc;
+}
+
+.container{
+    display:flex;
+    min-height:100vh;
+}
+
+/*==============================
+ SIDEBAR
+===============================*/
+
+.sidebar{
+
+    width:270px;
+    background:linear-gradient(180deg,#003366,#00509d);
+
+    color:#fff;
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    height:100vh;
+
+    overflow-y:auto;
+
+    transition:.4s;
+
+    box-shadow:5px 0 20px rgba(0,0,0,.15);
+
+    z-index:999;
+
+}
+
+/*==============================
+ LOGO
+===============================*/
+
+.logo{
+
+    padding:25px 15px;
+
+    text-align:center;
+
+    border-bottom:1px solid rgba(255,255,255,.15);
+
+}
+
+.logo img{
+
+    width:90px;
+
+    height:90px;
+
+    border-radius:50%;
+
+    background:#fff;
+
+    padding:8px;
+
+    margin-bottom:10px;
+
+}
+
+.logo h2{
+
+    font-size:22px;
+
+    font-weight:600;
+
+}
+
+/*==============================
+ MENU
+===============================*/
+
+.sidebar ul{
+
+    list-style:none;
+
+    margin-top:20px;
+
+}
+
+.sidebar ul li{
+
+    margin:8px 15px;
+
+}
+
+.sidebar ul li a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:15px 18px;
+
+    text-decoration:none;
+
+    color:#fff;
+
+    border-radius:10px;
+
+    transition:.3s;
+
+    font-size:16px;
+
+}
+
+.sidebar ul li a i{
+
+    width:22px;
+
+    text-align:center;
+
+    font-size:18px;
+
+}
+
+.sidebar ul li:hover a{
+
+    background:#ffffff;
+
+    color:#003366;
+
+    transform:translateX(5px);
+
+}
+
+.sidebar ul li.active a{
+
+    background:#FFD700;
+
+    color:#003366;
+
+    font-weight:bold;
+
+}
+
+/*==============================
+ SCROLLBAR
+===============================*/
+
+.sidebar::-webkit-scrollbar{
+
+    width:6px;
+
+}
+
+.sidebar::-webkit-scrollbar-thumb{
+
+    background:#FFD700;
+
+    border-radius:10px;
+
+}
+
+/*==============================
+ MAIN CONTENT
+===============================*/
+
+.main-content{
+
+    margin-left:270px;
+
+    width:calc(100% - 270px);
+
+    padding:25px;
+
+    transition:.4s;
+
+}
+
+/*==============================
+ MOBILE MENU BUTTON
+===============================*/
+
+.menu-toggle{
+
+    display:none;
+
+    position:fixed;
+
+    top:15px;
+
+    left:15px;
+
+    width:45px;
+
+    height:45px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#003366;
+
+    color:#fff;
+
+    font-size:22px;
+
+    cursor:pointer;
+
+    z-index:1001;
+
+}
+
+/*==============================
+ TABLET
+===============================*/
+
+@media(max-width:992px){
+
+.sidebar{
+
+    width:240px;
+
+}
+
+.main-content{
+
+    margin-left:240px;
+
+    width:calc(100% - 240px);
+
+}
+
+}
+
+/*==============================
+ MOBILE
+===============================*/
+
+@media(max-width:768px){
+
+.menu-toggle{
+
+    display:block;
+
+}
+
+.sidebar{
+
+    left:-270px;
+
+    width:270px;
+
+}
+
+.sidebar.active{
+
+    left:0;
+
+}
+
+.main-content{
+
+    margin-left:0;
+
+    width:100%;
+
+    padding:80px 15px 20px;
+
+}
+
+}
+
+/*==============================
+ SMALL MOBILE
+===============================*/
+
+@media(max-width:480px){
+
+.logo img{
+
+    width:70px;
+
+    height:70px;
+
+}
+
+.logo h2{
+
+    font-size:18px;
+
+}
+
+.sidebar{
+
+    width:240px;
+
+}
+
+.sidebar ul li a{
+
+    padding:12px;
+
+    font-size:15px;
+
+}
+
+}

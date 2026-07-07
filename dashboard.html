@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dhandai Enterprises Dashboard</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+		
+
+<script src="dashboard.js"></script>
+
+</head>
+
+<body onload="checkLogin();showUser();startClock();">
+<!-- =========================
+     TOP NAVBAR
+========================== -->
+
+<header class="top-navbar">
+
+    <div class="navbar-left">
+
+        <button id="menuBtn" class="mobile-menu-btn">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </button>
+
+        <h2>
+
+            <i class="fa-solid fa-chart-line"></i>
+
+            Dashboard
+
+        </h2>
+
+    </div>
+
+    <div class="navbar-right">
+
+        <div class="live-clock">
+
+            <i class="fa-solid fa-calendar-days"></i>
+
+            <span id="currentDate"></span>
+
+        </div>
+
+        <div class="live-clock">
+
+            <i class="fa-solid fa-clock"></i>
+
+            <span id="currentTime"></span>
+
+        </div>
+
+        <div class="admin-profile">
+
+            <img src="images/user.png" alt="Admin">
+
+            <div>
+
+                <h4 id="loggedUser">Admin</h4>
+
+                <small>Administrator</small>
+
+            </div>
+
+        </div>
+		
+		
+
+    </div>
+
+</header>
+<div class="container">
+
+    <!-- Sidebar -->
+
+    <aside  id="sidebar" class="sidebar">
+
+        <div class="logo">
+
+            <img src="images/logo.png">
+
+            <h2>धनदाई एंटरप्रायझेस</h2>
+
+        </div>
+
+        <ul>
+
+            <li class="active">
+                <a href="#">
+                    <i class="fa-solid fa-house"></i>
+                    Dashboard
+                </a>
+            </li>
+
+            <li>
+                <a href="employees.html">
+                    <i class="fa-solid fa-users"></i>
+                    Employees
+                </a>
+            </li>
+
+            <li>
+                <a href="attendance.html">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    Attendance
+                </a>
+            </li>
+
+            <li>
+                <a href="salary.html">
+                    <i class="fa-solid fa-money-bill"></i>
+                    Salary
+                </a>
+            </li>
+
+            <li>
+                <a href="reports.html">
+                    <i class="fa-solid fa-chart-column"></i>
+                    Reports
+                </a>
+            </li>
+
+            <li>
+                <a href="#">
+                    <i class="fa-solid fa-gear"></i>
+                    Settings
+                </a>
+            </li>
+
+            <li onclick="logout()">
+
+                <a href="#">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    Logout
+
+                </a>
+
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main -->
+
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <h2 id="loggedUser"></h2>
+
+            <div class="clock">
+
+                <span id="currentDate"></span>
+
+                |
+
+                <span id="currentTime"></span>
+
+            </div>
+
+        </header>
+
+        <!-- Cards -->
+
+        <section class="cards">
+
+            <div class="card blue">
+
+                <i class="fa-solid fa-users"></i>
+
+                <h3>Total Employees</h3>
+
+                <h1 id="empCount">0</h1>
+
+            </div>
+
+            <div class="card green">
+
+                <i class="fa-solid fa-user-check"></i>
+
+                <h3>Present Today</h3>
+
+                <h1 id="presentCount">0</h1>
+
+            </div>
+
+            <div class="card red">
+
+                <i class="fa-solid fa-user-xmark"></i>
+
+                <h3>Absent Today</h3>
+
+                <h1 id="absentCount">0</h1>
+
+            </div>
+
+            <div class="card orange">
+
+                <i class="fa-solid fa-indian-rupee-sign"></i>
+
+                <h3>Monthly Salary</h3>
+
+                <h1 id="salaryTotal">₹0</h1>
+
+            </div>
+
+        </section>
+
+        <!-- Attendance -->
+
+        <section class="attendance-section">
+
+            <h2>Today's Attendance</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>ID</th>
+
+                        <th>Name</th>
+
+                        <th>Status</th>
+
+                        <th>Check In</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="attendanceTable">
+
+                    <tr>
+
+                        <td colspan="4">
+
+                            No Attendance Found
+
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <!-- Activity -->
+
+        <section class="activity">
+
+            <h2>Recent Activity</h2>
+
+            <ul>
+
+                <li>✔ Employee Added</li>
+
+                <li>✔ Attendance Updated</li>
+
+                <li>✔ Salary Calculated</li>
+
+            </ul>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="login.js"></script>
+
+<script src="dashboard.js"></script>
+
+</body>
+
+</html>
